@@ -1,0 +1,21 @@
+p{
+    background-color: purple;
+    font-family: "Arial black";
+}
+ul{
+    font-size: smaller;
+    font-family: monospace;
+}
+ol{
+    color: green;
+}
+h2{
+border:2px solid red;
+}
+#Foods{
+    background-color: cornflowerblue;
+}
+.req{
+    color:turquoise;
+}
+

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <!--  name - text input
+age - number input
+food handlers permit yet - radio buttons
+start month - month
+-->
+    <head>
+        <!--Here we will store metadata-->
+        <title>Papa Johns</title>
+        
+        <meta charset="utf-8">
+        <link rel="stylesheet" href = "./style.css">
+    </head> 
+
+    <body>
+        <h1 class = "req">Papa Johns Homepage</h1>
+        <div><a href = "#Foods">Jump to Foods!</a></div>
+        <img src = "./papajohnsLogo.png" alt = "The Papa Johns Logo">
+        <h2>Contact Information</h2>
+
+        <p>
+            Legal<br>
+            Papa John's International, Inc.<br>
+            2002 Papa Johns Blvd<br>
+            Louisville, Kentucky, 40299-3393
+
+        </p>
+        <p>
+            <i>To get an idea of what we are like, watch<a href="https://youtu.be/4wLPqEhzS98?si=H2Xkj3ixzaO0XUAs"> this video</a> to see!</i> 
+
+        </p>
+        <h2 id = "Foods">Foods</h2>
+        <ul>
+            
+            <li>Cinnamon Pull-aparts</li>
+            <li>Soda</li>
+            <li class = "req">Pizzas
+                <ol>
+                    <li>Cheese</li>
+                    <li>Pepperoni</li>
+                    <li>Custom</li>
+                </ol>
+            </li>
+
+        </ul>
+        <h2>Standards</h2>
+        <ol>
+            <li>Treat staff well</li>
+            <li>Be sane</li>
+            <li>Act like you would to a friend</li>
+        </ol>
+        
+        <h2 class = "req">Apply Here!</h2>
+        <form method = "post" action = "https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec">
+            <div>
+                <label for = "Nametextbox">Name:</label>
+                <input id = "Nametextbox" name = "Namebox" type = "text" value = "Name">
+            </div>
+            <div>    
+                <label for = "Agetextbox">Age:</label>
+                <input id = "Agetextbox" name = "Age" type = "number" value = "18">
+            </div>
+            <div>
+                Do you have your food handlers permit?
+
+                <label for = "PositivePermit">Yes</label>
+                <input id = "PositivePermit" type = "radio" name ="FoodPermit" value = "Yes">
+                <label for = "NegativePermit">No</label>
+                <input id = "NegativePermit" type = "radio" name ="FoodPermit" value = "No">
+
+
+            </div>
+            <div>
+            <label for="start">Start month:</label>
+                <input type="month" id="start" name="start" min="2026-03" value="2026-03">
+            </div>            
+            <div>
+            <button type = "submit">
+                Submit Application
+            </button>
+            </div>
+        </form>
+    </body>
+</html>
